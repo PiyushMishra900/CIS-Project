@@ -1,0 +1,10 @@
+pytesseract
+opencv-python
+pillow
+numpy
+scikit-learn
+pandas
+regex
+nltk
+joblib
+tqdm
